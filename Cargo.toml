@@ -1,0 +1,16 @@
+[package]
+name = "wpe"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "wpe"
+path = "src/main.rs"
+
+[dependencies]
+clap       = { version = "4", features = ["derive"] }
+anyhow     = "1"
+ratatui    = "0.29"
+crossterm  = "0.28"
+serde      = { version = "1", features = ["derive"] }
+serde_json = "1"
